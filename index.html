@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>مفوضية تشجيع الاستثمار | ولاية الخرطوم</title>
-    
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <!-- Google Fonts: Tajawal -->
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+
     <!-- Icons: FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -26,27 +28,48 @@
         }
 
         :root {
-            --primary-green: #00664F; 
+            --primary-green: #00664F;
             --secondary-green: #4CAF50;
             --accent-gold: #C5A059;
             --dark-gray: #1F2937;
         }
 
-        .bg-primary-green { background-color: var(--primary-green); }
-        .text-primary-green { color: var(--primary-green); }
-        .bg-accent-gold { background-color: var(--accent-gold); }
-        .text-accent-gold { color: var(--accent-gold); }
-        .border-primary-green { border-color: var(--primary-green); }
-        
+        .bg-primary-green {
+            background-color: var(--primary-green);
+        }
+
+        .text-primary-green {
+            color: var(--primary-green);
+        }
+
+        .bg-accent-gold {
+            background-color: var(--accent-gold);
+        }
+
+        .text-accent-gold {
+            color: var(--accent-gold);
+        }
+
+        .border-primary-green {
+            border-color: var(--primary-green);
+        }
+
         /* Dropdown Menu Animation */
         .group:hover .group-hover\:block {
             display: block;
             animation: fadeInMenu 0.2s ease-in-out forwards;
         }
-        
+
         @keyframes fadeInMenu {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         /* Hero Section */
@@ -61,24 +84,34 @@
             display: none;
             animation: fadeIn 0.5s ease-in-out;
         }
+
         .page-section.active {
             display: block;
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         /* Custom Scrollbar for Dropdowns */
         .custom-scroll::-webkit-scrollbar {
             width: 6px;
         }
+
         .custom-scroll::-webkit-scrollbar-track {
-            background: #f1f1f1; 
+            background: #f1f1f1;
         }
+
         .custom-scroll::-webkit-scrollbar-thumb {
-            background: #C5A059; 
+            background: #C5A059;
             border-radius: 3px;
         }
 
@@ -86,12 +119,14 @@
         .modal {
             transition: opacity 0.25s ease;
         }
+
         body.modal-active {
             overflow-x: hidden;
             overflow-y: visible !important;
         }
     </style>
 </head>
+
 <body class="flex flex-col min-h-screen">
 
     <!-- Top Bar (Social & Contact) -->
@@ -102,7 +137,8 @@
                 <span><i class="fas fa-envelope ml-1 text-accent-gold"></i>iec.krt.gov@gmail.com</span>
             </div>
             <div>
-                <a href="https://www.facebook.com/share/1N8BAEJ3fM/" target="_blank" class="hover:text-accent-gold transition">
+                <a href="https://www.facebook.com/share/1N8BAEJ3fM/" target="_blank"
+                    class="hover:text-accent-gold transition">
                     <i class="fab fa-facebook-f"></i> فيسبوك
                 </a>
             </div>
@@ -112,29 +148,33 @@
     <!-- Header / Navbar -->
     <header class="bg-white shadow-md fixed w-full z-50 top-0 md:top-8 transition-all duration-300" id="main-header">
         <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            
+
             <!-- Logo Section -->
             <!-- The filename 'I.E.C Logomain.png' is used here. Ensure this file is in the same folder as index.html -->
             <div class="flex items-center gap-4 cursor-pointer" onclick="navigateTo('home')">
-                <img src="I.E.C Logomain.png" onerror="this.src='https://cdn-icons-png.flaticon.com/512/2620/2620633.png'" alt="شعار المفوضية" class="h-20 md:h-28 w-auto object-contain transition hover:scale-105 duration-300">
-                
-                <div class="flex flex-col">
-                    <h1 class="text-xl md:text-3xl font-bold text-primary-green leading-tight">مفوضية تشجيع الاستثمار</h1>
+                <img src="I.E.C Logomain.png" onerror="this.src='IEClogofull.png'" alt="شعار المفوضية"
+                    class="h-20 md:h-28 w-auto object-contain transition hover:scale-105 duration-300">
+
+                <!-- <div class="flex flex-col">
+                    <h1 class="text-xl md:text-3xl font-bold text-primary-green leading-tight">مفوضية تشجيع الاستثمار
+                    </h1>
                     <h2 class="text-sm md:text-lg text-gray-600 font-medium tracking-wide">ولاية الخرطوم</h2>
-                </div>
+                </div> -->
             </div>
 
             <!-- Desktop Menu -->
             <nav class="hidden lg:flex items-center space-x-4 space-x-reverse text-sm font-bold">
-                
-                <button onclick="navigateTo('home')" class="nav-link text-gray-700 hover:text-primary-green transition py-4 px-2">الرئيسية</button>
-                
+
+                <button onclick="navigateTo('home')"
+                    class="nav-link text-gray-700 hover:text-primary-green transition py-4 px-2">الرئيسية</button>
+
                 <!-- Dynamic Menu: Sectors -->
                 <div class="relative group">
                     <button class="flex items-center text-gray-700 hover:text-primary-green transition py-4 px-2">
-                         الفرص (قطاعات) <i class="fas fa-chevron-down mr-1 text-xs"></i>
+                        الفرص (قطاعات) <i class="fas fa-chevron-down mr-1 text-xs"></i>
                     </button>
-                    <div class="absolute hidden group-hover:block w-72 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0 max-h-96 overflow-y-auto custom-scroll" id="nav-sectors-container">
+                    <div class="absolute hidden group-hover:block w-72 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0 max-h-96 overflow-y-auto custom-scroll"
+                        id="nav-sectors-container">
                         <!-- Populated via JS -->
                     </div>
                 </div>
@@ -144,27 +184,35 @@
                     <button class="flex items-center text-gray-700 hover:text-primary-green transition py-4 px-2">
                         الفرص (محليات) <i class="fas fa-chevron-down mr-1 text-xs"></i>
                     </button>
-                    <div class="absolute hidden group-hover:block w-72 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0 max-h-96 overflow-y-auto custom-scroll" id="nav-localities-container">
+                    <div class="absolute hidden group-hover:block w-72 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0 max-h-96 overflow-y-auto custom-scroll"
+                        id="nav-localities-container">
                         <!-- Populated via JS -->
                     </div>
                 </div>
 
-                <button onclick="navigateTo('library')" class="nav-link text-gray-700 hover:text-primary-green transition py-4 px-2">
-                   <i class="fas fa-book ml-1"></i> مكتبة المستثمر
+                <button onclick="navigateTo('library')"
+                    class="nav-link text-gray-700 hover:text-primary-green transition py-4 px-2">
+                    <i class="fas fa-book ml-1"></i> مكتبة المستثمر
                 </button>
 
-                 <!-- Services Menu -->
-                 <div class="relative group">
+                <!-- Services Menu -->
+                <div class="relative group">
                     <button class="flex items-center text-gray-700 hover:text-primary-green transition py-4 px-2">
                         الخدمات <i class="fas fa-chevron-down mr-1 text-xs"></i>
                     </button>
-                    <div class="absolute hidden group-hover:block w-48 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0">
-                        <button onclick="navigateTo('procedures')" class="block w-full text-right px-4 py-3 text-sm text-gray-700 hover:bg-green-50 border-b">مرشد الإجراءات</button>
-                        <button onclick="navigateTo('law')" class="block w-full text-right px-4 py-3 text-sm text-gray-700 hover:bg-green-50">قانون الاستثمار</button>
+                    <div
+                        class="absolute hidden group-hover:block w-48 bg-white shadow-xl rounded-b-lg border-t-4 border-accent-gold top-full right-0">
+                        <button onclick="navigateTo('procedures')"
+                            class="block w-full text-right px-4 py-3 text-sm text-gray-700 hover:bg-green-50 border-b">مرشد
+                            الإجراءات</button>
+                        <button onclick="navigateTo('law')"
+                            class="block w-full text-right px-4 py-3 text-sm text-gray-700 hover:bg-green-50">قانون
+                            الاستثمار</button>
                     </div>
                 </div>
 
-                <button onclick="navigateTo('contact-page')" class="bg-accent-gold text-white px-5 py-2 rounded-full hover:bg-yellow-600 transition shadow-md mr-2">
+                <button onclick="navigateTo('contact-page')"
+                    class="bg-accent-gold text-white px-5 py-2 rounded-full hover:bg-yellow-600 transition shadow-md mr-2">
                     اتصل بنا
                 </button>
             </nav>
@@ -176,10 +224,12 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t h-screen overflow-y-auto pb-40 fixed w-full z-40">
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t h-screen overflow-y-auto pb-40 fixed w-full z-40">
             <div class="flex flex-col p-4 space-y-2">
-                <button onclick="navigateTo('home')" class="text-right font-bold text-gray-800 py-3 border-b">الرئيسية</button>
-                
+                <button onclick="navigateTo('home')"
+                    class="text-right font-bold text-gray-800 py-3 border-b">الرئيسية</button>
+
                 <div class="py-2 border-b">
                     <span class="text-gray-500 text-sm mb-2 block font-bold">تصفح حسب القطاع</span>
                     <div id="mobile-sectors-list" class="pr-2 space-y-2"></div>
@@ -190,8 +240,10 @@
                     <div id="mobile-localities-list" class="pr-2 space-y-2"></div>
                 </div>
 
-                <button onclick="navigateTo('library')" class="text-right font-bold text-gray-800 py-3 border-b">مكتبة المستثمر</button>
-                <button onclick="navigateTo('contact-page')" class="bg-primary-green text-white py-3 rounded mt-4 w-full">اتصل بنا</button>
+                <button onclick="navigateTo('library')" class="text-right font-bold text-gray-800 py-3 border-b">مكتبة
+                    المستثمر</button>
+                <button onclick="navigateTo('contact-page')"
+                    class="bg-primary-green text-white py-3 rounded mt-4 w-full">اتصل بنا</button>
             </div>
         </div>
     </header>
@@ -205,7 +257,9 @@
             <div class="hero-bg text-white min-h-[80vh] flex items-center relative">
                 <div class="absolute inset-0 bg-black opacity-30"></div>
                 <div class="container mx-auto px-4 relative z-10 text-center md:text-right" data-aos="fade-up">
-                    <span class="bg-accent-gold text-white px-4 py-1 rounded-sm text-sm font-bold mb-6 inline-block tracking-wide">الاستثمار الأمثل للموارد</span>
+                    <span
+                        class="bg-accent-gold text-white px-4 py-1 rounded-sm text-sm font-bold mb-6 inline-block tracking-wide">الاستثمار
+                        الأمثل للموارد</span>
                     <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
                         مفوضية تشجيع الاستثمار<br>
                         <span class="text-gray-200 text-3xl md:text-5xl font-light">ولاية الخرطوم</span>
@@ -214,10 +268,12 @@
                         بوابة إلكترونية موحدة تربطك بأكثر من 500 فرصة استثمارية في القطاعات الزراعية، الصناعية والخدمية.
                     </p>
                     <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4 md:space-x-reverse">
-                        <button onclick="showAllOpportunities()" class="bg-white text-primary-green px-10 py-4 rounded shadow-lg font-bold hover:bg-gray-100 transition transform hover:-translate-y-1">
+                        <button onclick="showAllOpportunities()"
+                            class="bg-white text-primary-green px-10 py-4 rounded shadow-lg font-bold hover:bg-gray-100 transition transform hover:-translate-y-1">
                             استكشف الفرص
                         </button>
-                        <button onclick="navigateTo('library')" class="bg-accent-gold text-white px-10 py-4 rounded font-bold hover:bg-yellow-600 transition">
+                        <button onclick="navigateTo('library')"
+                            class="bg-accent-gold text-white px-10 py-4 rounded font-bold hover:bg-yellow-600 transition">
                             مكتبة المستثمر
                         </button>
                     </div>
@@ -257,16 +313,19 @@
         <!-- ==================== OPPORTUNITIES PAGE (DYNAMIC) ==================== -->
         <section id="opportunities" class="page-section bg-gray-50 py-12">
             <div class="container mx-auto px-4">
-                
+
                 <!-- Search & Filter Header -->
                 <div class="bg-white p-6 rounded-lg shadow-md mb-8">
                     <div class="flex flex-col md:flex-row justify-between items-center gap-4">
                         <div>
-                            <h2 class="text-2xl font-bold text-primary-green mb-1" id="opp-page-title">كل الفرص الاستثمارية</h2>
+                            <h2 class="text-2xl font-bold text-primary-green mb-1" id="opp-page-title">كل الفرص
+                                الاستثمارية</h2>
                             <p class="text-gray-500 text-sm" id="opp-count-label">جاري التحميل...</p>
                         </div>
                         <div class="w-full md:w-1/2 relative">
-                            <input type="text" id="search-input" onkeyup="filterProjects()" placeholder="ابحث عن اسم مشروع، قطاع، أو محلية..." class="w-full p-3 pr-10 border rounded-lg focus:outline-none focus:border-primary-green">
+                            <input type="text" id="search-input" onkeyup="filterProjects()"
+                                placeholder="ابحث عن اسم مشروع، قطاع، أو محلية..."
+                                class="w-full p-3 pr-10 border rounded-lg focus:outline-none focus:border-primary-green">
                             <i class="fas fa-search absolute top-4 right-4 text-gray-400"></i>
                         </div>
                     </div>
@@ -276,7 +335,7 @@
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
                     <!-- Cards will be injected here via JavaScript -->
                 </div>
-                
+
                 <!-- Empty State -->
                 <div id="no-results" class="hidden text-center py-12">
                     <i class="fas fa-folder-open text-gray-300 text-6xl mb-4"></i>
@@ -296,47 +355,65 @@
                 </div>
 
                 <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                    
+
                     <!-- File 1: Law -->
-                    <div class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
-                        <div class="absolute top-0 right-0 bg-primary-green text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">قانون</div>
+                    <div
+                        class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                        <div
+                            class="absolute top-0 right-0 bg-primary-green text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">
+                            قانون</div>
                         <div class="text-center mb-6 mt-4">
-                            <i class="fas fa-gavel text-5xl text-gray-400 group-hover:text-primary-green transition"></i>
+                            <i
+                                class="fas fa-gavel text-5xl text-gray-400 group-hover:text-primary-green transition"></i>
                         </div>
                         <h3 class="text-xl font-bold text-center mb-2">قانون الاستثمار 2015</h3>
-                        <p class="text-gray-500 text-center text-sm mb-6">تعديل 2018 - يوضح الضمانات والميزات التفضيلية.</p>
+                        <p class="text-gray-500 text-center text-sm mb-6">تعديل 2018 - يوضح الضمانات والميزات التفضيلية.
+                        </p>
                         <div class="flex gap-2">
-                             <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3" target="_blank" class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
+                            <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3"
+                                target="_blank"
+                                class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
                                 <i class="fas fa-download ml-1"></i> تحميل / عرض
                             </a>
                         </div>
                     </div>
 
                     <!-- File 2: Guide -->
-                    <div class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
-                        <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">دليل</div>
+                    <div
+                        class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                        <div
+                            class="absolute top-0 right-0 bg-blue-600 text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">
+                            دليل</div>
                         <div class="text-center mb-6 mt-4">
-                            <i class="fas fa-book-reader text-5xl text-gray-400 group-hover:text-blue-600 transition"></i>
+                            <i
+                                class="fas fa-book-reader text-5xl text-gray-400 group-hover:text-blue-600 transition"></i>
                         </div>
                         <h3 class="text-xl font-bold text-center mb-2">دليل المستثمر 2015</h3>
                         <p class="text-gray-500 text-center text-sm mb-6">تعرف على مناخ الاستثمار والموارد المتاحة.</p>
                         <div class="flex gap-2">
-                            <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3" target="_blank" class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
+                            <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3"
+                                target="_blank"
+                                class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
                                 <i class="fas fa-download ml-1"></i> تحميل / عرض
                             </a>
                         </div>
                     </div>
 
                     <!-- File 3: Procedures -->
-                    <div class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
-                        <div class="absolute top-0 right-0 bg-red-600 text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">إجراءات</div>
+                    <div
+                        class="bg-gray-50 rounded-xl p-6 border border-gray-200 hover:shadow-xl transition transform hover:-translate-y-1 relative group">
+                        <div
+                            class="absolute top-0 right-0 bg-red-600 text-white text-xs px-3 py-1 rounded-bl-lg rounded-tr-lg">
+                            إجراءات</div>
                         <div class="text-center mb-6 mt-4">
                             <i class="fas fa-list-check text-5xl text-gray-400 group-hover:text-red-600 transition"></i>
                         </div>
                         <h3 class="text-xl font-bold text-center mb-2">مرشد الإجراءات 2018</h3>
                         <p class="text-gray-500 text-center text-sm mb-6">خطوات التقديم عبر النافذة الموحدة.</p>
                         <div class="flex gap-2">
-                             <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3" target="_blank" class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
+                            <a href="https://drive.google.com/drive/folders/19McqGz3zbSlwdlxhqSNITvdQPBz5pDR3"
+                                target="_blank"
+                                class="w-full bg-accent-gold text-white py-2 rounded font-bold hover:bg-yellow-600 transition text-center text-sm">
                                 <i class="fas fa-download ml-1"></i> تحميل / عرض
                             </a>
                         </div>
@@ -349,10 +426,16 @@
         <!-- ==================== PROCEDURES & LAW & CONTACT (Static) ==================== -->
         <!-- (Kept same as previous version for brevity, as user focused on Data Accuracy) -->
         <section id="procedures" class="page-section bg-gray-50 py-16">
-            <div class="container mx-auto px-4 text-center"><h2 class="text-3xl font-bold text-primary-green">خطوات الاستثمار</h2><p class="mt-4">راجع ملف "مرشد الإجراءات" في المكتبة للتفاصيل الكاملة.</p></div>
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-primary-green">خطوات الاستثمار</h2>
+                <p class="mt-4">راجع ملف "مرشد الإجراءات" في المكتبة للتفاصيل الكاملة.</p>
+            </div>
         </section>
         <section id="law" class="page-section bg-white py-16">
-             <div class="container mx-auto px-4 text-center"><h2 class="text-3xl font-bold text-primary-green">القوانين واللوائح</h2><p class="mt-4">راجع ملف "قانون الاستثمار" في المكتبة للتفاصيل الكاملة.</p></div>
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-primary-green">القوانين واللوائح</h2>
+                <p class="mt-4">راجع ملف "قانون الاستثمار" في المكتبة للتفاصيل الكاملة.</p>
+            </div>
         </section>
         <section id="contact-page" class="page-section bg-white py-16">
             <div class="container mx-auto px-4 text-center">
@@ -361,10 +444,12 @@
                     <p class="text-xl mb-4 font-bold text-gray-800">مقر المفوضية</p>
                     <p class="text-gray-600 mb-6">ولاية الخرطوم، السودان</p>
                     <div class="flex flex-col md:flex-row justify-center gap-6">
-                        <a href="tel:00249126434639" class="flex items-center justify-center gap-2 bg-white px-6 py-3 rounded shadow hover:text-primary-green">
+                        <a href="tel:00249126434639"
+                            class="flex items-center justify-center gap-2 bg-white px-6 py-3 rounded shadow hover:text-primary-green">
                             <i class="fas fa-phone"></i> <span dir="ltr">00249 126 434 639</span>
                         </a>
-                        <a href="mailto:iec.krt.gov@gmail.com" class="flex items-center justify-center gap-2 bg-white px-6 py-3 rounded shadow hover:text-primary-green">
+                        <a href="mailto:iec.krt.gov@gmail.com"
+                            class="flex items-center justify-center gap-2 bg-white px-6 py-3 rounded shadow hover:text-primary-green">
                             <i class="fas fa-envelope"></i> iec.krt.gov@gmail.com
                         </a>
                     </div>
@@ -375,14 +460,20 @@
     </main>
 
     <!-- Modal for Project Details -->
-    <div id="project-modal" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+    <div id="project-modal"
+        class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
         <div class="modal-overlay absolute w-full h-full bg-gray-900 opacity-50" onclick="closeModal()"></div>
-        
-        <div class="modal-container bg-white w-11/12 md:max-w-2xl mx-auto rounded shadow-lg z-50 overflow-y-auto max-h-[90vh] animate-slide-up">
-            
-            <div class="modal-close absolute top-0 right-0 cursor-pointer flex flex-col items-center mt-4 mr-4 text-white text-sm z-50" onclick="closeModal()">
-                <svg class="fill-current text-white" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
-                    <path d="M14.53 4.53l-1.06-1.06L9 7.94 4.53 3.47 3.47 4.53 7.94 9l-4.47 4.47 1.06 1.06L9 10.06l4.47 4.47 1.06-1.06L10.06 9z"></path>
+
+        <div
+            class="modal-container bg-white w-11/12 md:max-w-2xl mx-auto rounded shadow-lg z-50 overflow-y-auto max-h-[90vh] animate-slide-up">
+
+            <div class="modal-close absolute top-0 right-0 cursor-pointer flex flex-col items-center mt-4 mr-4 text-white text-sm z-50"
+                onclick="closeModal()">
+                <svg class="fill-current text-white" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 18 18">
+                    <path
+                        d="M14.53 4.53l-1.06-1.06L9 7.94 4.53 3.47 3.47 4.53 7.94 9l-4.47 4.47 1.06 1.06L9 10.06l4.47 4.47 1.06-1.06L10.06 9z">
+                    </path>
                 </svg>
             </div>
 
@@ -390,26 +481,31 @@
             <div class="modal-content text-right relative">
                 <!-- Header Image -->
                 <div class="h-48 w-full relative">
-                     <img id="modal-img" src="" class="w-full h-full object-cover rounded-t">
-                     <div class="absolute bottom-0 right-0 bg-primary-green text-white px-4 py-2 rounded-tl-lg font-bold" id="modal-category">
+                    <img id="modal-img" src="" class="w-full h-full object-cover rounded-t">
+                    <div class="absolute bottom-0 right-0 bg-primary-green text-white px-4 py-2 rounded-tl-lg font-bold"
+                        id="modal-category">
                         <!-- Category -->
-                     </div>
+                    </div>
                 </div>
 
                 <div class="py-4 px-6">
                     <h2 class="text-2xl font-bold text-gray-800 mb-2" id="modal-title">عنوان المشروع</h2>
-                    <p class="text-sm text-gray-500 mb-4" id="modal-loc"><i class="fas fa-map-marker-alt ml-1"></i> الموقع</p>
-                    
+                    <p class="text-sm text-gray-500 mb-4" id="modal-loc"><i class="fas fa-map-marker-alt ml-1"></i>
+                        الموقع</p>
+
                     <hr class="border-gray-200 mb-4">
-                    
+
                     <h3 class="font-bold text-lg text-primary-green mb-2">وصف الفرصة</h3>
                     <p class="text-gray-600 leading-relaxed mb-6" id="modal-desc">
                         وصف تفصيلي للمشروع...
                     </p>
 
                     <div class="flex justify-end pt-2">
-                        <button onclick="closeModal()" class="px-4 py-2 bg-gray-200 p-3 rounded-lg text-gray-700 hover:bg-gray-300 ml-2 transition">إغلاق</button>
-                        <a href="mailto:iec.krt.gov@gmail.com" class="px-4 py-2 bg-accent-gold p-3 rounded-lg text-white hover:bg-yellow-600 transition">استفسر عن هذه الفرصة</a>
+                        <button onclick="closeModal()"
+                            class="px-4 py-2 bg-gray-200 p-3 rounded-lg text-gray-700 hover:bg-gray-300 ml-2 transition">إغلاق</button>
+                        <a href="mailto:iec.krt.gov@gmail.com"
+                            class="px-4 py-2 bg-accent-gold p-3 rounded-lg text-white hover:bg-yellow-600 transition">استفسر
+                            عن هذه الفرصة</a>
                     </div>
                 </div>
             </div>
@@ -491,10 +587,10 @@
         document.addEventListener('DOMContentLoaded', () => {
             initializeMenus();
             loadAllProjectsFlattened();
-            
+
             // Check for URL params to filter immediately
             const urlParams = new URLSearchParams(window.location.search);
-            if(urlParams.has('filter')) {
+            if (urlParams.has('filter')) {
                 document.getElementById('search-input').value = urlParams.get('filter');
                 filterProjects();
             }
@@ -504,7 +600,7 @@
         function initializeMenus() {
             const sectorContainer = document.getElementById('nav-sectors-container');
             const mobileSectorList = document.getElementById('mobile-sectors-list');
-            
+
             Object.keys(db.sectors).forEach(sector => {
                 // Desktop
                 const item = document.createElement('button');
@@ -591,19 +687,19 @@
             navigateTo('opportunities');
             let filtered;
             if (db.localities[locName]) {
-                 // Explicit list in DB
-                 filtered = db.localities[locName].map(p => ({...p, category: locName}));
+                // Explicit list in DB
+                filtered = db.localities[locName].map(p => ({ ...p, category: locName }));
             } else {
-                 // Search in all projects
-                 filtered = allProjects.filter(p => p.loc.includes(locName) || p.category === locName);
+                // Search in all projects
+                filtered = allProjects.filter(p => p.loc.includes(locName) || p.category === locName);
             }
             renderProjects(filtered, `محلية: ${locName}`);
         }
 
         function filterProjects() {
             const query = document.getElementById('search-input').value.toLowerCase();
-            const filtered = allProjects.filter(p => 
-                p.title.toLowerCase().includes(query) || 
+            const filtered = allProjects.filter(p =>
+                p.title.toLowerCase().includes(query) ||
                 p.desc.toLowerCase().includes(query) ||
                 p.loc.toLowerCase().includes(query) ||
                 p.category.toLowerCase().includes(query)
@@ -646,7 +742,7 @@
                 const isStrategic = p.tag === 'استراتيجي';
                 const card = document.createElement('div');
                 card.className = `bg-white rounded-lg shadow hover:shadow-xl transition duration-300 border-b-4 ${isStrategic ? 'border-red-500' : 'border-primary-green'} fade-in flex flex-col`;
-                
+
                 const imgUrl = getImageForProject(p);
                 // Safe serialization for onclick
                 const pString = JSON.stringify(p).replace(/"/g, '&quot;');
@@ -682,7 +778,7 @@
             document.getElementById('modal-loc').innerHTML = `<i class="fas fa-map-marker-alt ml-1"></i> ${project.loc}`;
             document.getElementById('modal-category').textContent = project.category;
             document.getElementById('modal-img').src = getImageForProject(project);
-            
+
             const modal = document.getElementById('project-modal');
             modal.classList.remove('opacity-0', 'pointer-events-none');
             document.body.classList.add('modal-active');
@@ -695,7 +791,7 @@
         }
 
         // Close on Esc
-        document.onkeydown = function(evt) {
+        document.onkeydown = function (evt) {
             evt = evt || window.event;
             if (evt.keyCode == 27) {
                 closeModal();
@@ -703,4 +799,5 @@
         };
     </script>
 </body>
+
 </html>
